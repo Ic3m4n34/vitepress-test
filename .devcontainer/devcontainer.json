@@ -1,0 +1,21 @@
+{
+	"name": "VitePress Documentation",
+	"image": "mcr.microsoft.com/devcontainers/typescript-node:1-22-bookworm",
+	"features": {
+		"ghcr.io/devcontainers-extra/features/pnpm:2": {}
+	},
+	"forwardPorts": [5173],
+	"postCreateCommand": "pnpm install",
+	"postStartCommand": "pnpm docs:dev",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"Vue.volar",
+				"dbaeumer.vscode-eslint",
+				"esbenp.prettier-vscode",
+				"christian-kohler.path-intellisense"
+			]
+		}
+	},
+	"remoteUser": "root"
+}
